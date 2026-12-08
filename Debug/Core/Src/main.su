@@ -1,0 +1,17 @@
+../Core/Src/main.c:279:53:dummy_eval_2d	0	static
+../Core/Src/main.c:459:14:run_hyperperiod_once	64	static
+../Core/Src/main.c:501:14:run_hyperperiod_dummy	64	static
+../Core/Src/main.c:168:13:uart_printf	272	static
+../Core/Src/main.c:246:53:wrap_shock_diag_flash	4	static
+../Core/Src/main.c:245:53:wrap_torque_mtpa_spm	4	static
+../Core/Src/main.c:244:53:wrap_ntc_therm_spm	4	static
+../Core/Src/main.c:241:53:wrap_eff_map_spm	4	static
+../Core/Src/main.c:240:53:wrap_inv_loss_spm	4	static
+../Core/Src/main.c:239:53:wrap_fw_limit_flash	0	static
+../Core/Src/main.c:238:53:wrap_pwm_comp_spm	4	static
+../Core/Src/main.c:237:53:wrap_cogging_trq_spm	4	static
+../Core/Src/main.c:236:53:wrap_fluxQ_spm	4	static
+../Core/Src/main.c:235:53:wrap_fluxD_spm	4	static
+../Core/Src/main.c:777:6:SystemClock_Config	88	static,ignoring_inline_asm
+../Core/Src/main.c:668:5:main	512	static,ignoring_inline_asm
+../Core/Src/main.c:829:6:Error_Handler	0	static,ignoring_inline_asm
